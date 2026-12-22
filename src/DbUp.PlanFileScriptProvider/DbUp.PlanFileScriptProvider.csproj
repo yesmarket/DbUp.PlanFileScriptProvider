@@ -9,7 +9,7 @@
 
   <ItemGroup>
     <PackageReference Include="dbup" Version="[3.3.5,5.0.0)" />
-    <PackageReference Include="YamlDotNet" Version="[6.0.0,7.0.0)" />
+    <PackageReference Include="YamlDotNet" Version="18.1.2" />
   </ItemGroup>
 
 </Project>
